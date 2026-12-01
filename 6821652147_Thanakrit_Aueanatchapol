@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+    <!-- หัวเว็บไซต์ -->
+    <table width="600" align="center">
+        <tr>
+        <td>
+        <b>JOB.OCSC.GO.TH</b>
+        <br>
+        ศูนย์รวมข่าวสารงานราชการของสำนักงาน ก.พ.
+        </td>
+        </tr>
+    </table>
+
+    <!-- หัวข้อสมัครสมาชิก -->
+    <table width="600" align="center">
+        <tr>
+        <td><h2>สมัครสมาชิก</h2></td>
+        <td align="right"><font color="red">* จำเป็น</font></td>
+        </tr>
+    </table>
+
+    <!-- ฟอร์มสมัครสมาชิก -->
+    <form>
+        <table width="600" align="center" cellpadding="10">
+
+        <tr>
+        <td width="250">เลขประจำตัวประชาชน *</td>
+        <td><input type="text" placeholder="0-0000-00000-00-0" size="35"></td>
+        </tr>
+
+        <tr>
+        <td>เพศ *</td>
+        <td>
+        <input type="radio" name="gender" checked> ชาย
+        <input type="radio" name="gender"> หญิง
+        </td>
+        </tr>
+
+        <tr>
+        <td>คำนำหน้า *</td>
+        <td><input type="text" size="35"></td>
+        </tr>
+
+        <tr>
+        <td>ชื่อจริง (ไม่ต้องมีคำนำหน้า) *</td>
+        <td><input type="text" size="35"></td>
+        </tr>
+
+        <tr>
+        <td>นามสกุล *</td>
+        <td><input type="text" size="35"></td>
+        </tr>
+
+        <tr>
+        <td>วัน/เดือน/ปีเกิด (พ.ศ.) *</td>
+        <td><input type="text" placeholder="วว/ดด/ปปปป" size="35"></td>
+        </tr>
+
+        <tr>
+        <td>เลขหลังบัตรประจำตัวประชาชน *</td>
+        <td><input type="text" placeholder="AAA-0000000-00" size="35"></td>
+        </tr>
+
+        <tr>
+        <td>อีเมล *</td>
+        <td><input type="email" size="35"></td>
+        </tr>
+
+        <tr>
+        <td>เบอร์โทรศัพท์ *</td>
+        <td><input type="tel" size="35"></td>
+        </tr>
+
+        <tr>
+        <td>นักเรียนทุน ODOS *</td>
+        <td>
+        <input type="radio" name="odos" checked>
+        ไม่ได้เป็นนักเรียนทุน ODOS
+        <br>
+        <input type="radio" name="odos">
+        เป็นนักเรียนทุน ODOS (One District One Scholarship)
+        </td>
+        </tr>
+
+        <tr>
+        <td>รหัสผ่าน *</td>
+        <td>
+        <input type="password" placeholder="โปรดกำหนดรหัสผ่าน" size="35">
+        <ul>
+        <li>รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร แต่ไม่เกิน 20 ตัวอักษร</li>
+        <li>รหัสผ่านต้องประกอบด้วย A-Z หรือ a-z อย่างน้อย 4 ตัวอักษร</li>
+        </ul>
+        </td>
+        </tr>
+
+        <tr>
+        <td>ยืนยันรหัสผ่าน *</td>
+        <td><input type="password" placeholder="โปรดยืนยันรหัสผ่าน" size="35"></td>
+        </tr>
+
+        <tr>
+        <td colspan="2" align="center">
+        <button type="submit">สมัครสมาชิก</button>
+        <button type="reset">ล้างข้อมูล</button>
+        </td>
+        </tr>
+
+        </table>
+    </form>
+
+</body>
+</html>
